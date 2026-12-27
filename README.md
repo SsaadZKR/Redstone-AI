@@ -1,6 +1,6 @@
 <div align="center">
 
-![Redstone AI](assets/redstone-core.svg)
+![Redstone AI](assets/Redstone-AI-Pixel-Logo-Banner.png)
 
 # REDSTONE AI
 
